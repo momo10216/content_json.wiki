@@ -8,4 +8,6 @@ Follow these steps:
 * Put the following text into a new or existing article: `{json url=[https://api.github.com/repos/momo10216/plg_json/releases] scope=[all] view=[table] fields=[tag_name,name,zipball_url] labels=[Version,Description,ZIP] sortField=[tag_name] sortDirection=[desc]}`
 
 # Options
-
+| Option | Description |
+|--------|-------------|
+| url    |             |
