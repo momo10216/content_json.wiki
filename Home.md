@@ -13,7 +13,7 @@ Follow these steps:
 | fields         | Fields to be displayed (only used by table or record view)  | tag_name,name,zipball_url  |
 | labels         | Labels for lists to be displayed (only used by table or record view)  | Version,Description,ZIP  |
 | scope          | Define the scope of the data to be displayed. You can use: numbers, ranges, oldest, latest  | 1-oldest, 1-, oldest-latest  |
-| sortDirection  |                           |         |
-| sortField      |                           |         |
+| sortDirection  | Define order (asc, desc) to be used for sorting.  | desc  |
+| sortField      | Define field to be used for sorting.  | tag_name  |
 | url            | URL of the JSON service.  | http://ip.jsontest.com/  |
 | view           |             |             |         |
