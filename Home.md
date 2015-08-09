@@ -16,4 +16,4 @@ Follow these steps:
 | sortDirection  | Define order (asc, desc) to be used for sorting.  | desc  |
 | sortField      | Define field to be used for sorting.  | tag_name  |
 | url            | URL of the JSON service.  | http://ip.jsontest.com/  |
-| view           |             |             |         |
+| view           | Define the type (table, records, fields) of display to be used.  | table  |
