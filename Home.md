@@ -15,5 +15,5 @@ Follow these steps:
 | scope          | Define the scope of the data to be displayed. You can use: numbers, ranges, oldest, latest  | 1-oldest, 1-, oldest-latest  |
 | sortDirection  |                           |         |
 | sortField      |                           |         |
-| url            | URL of the JSON service.  | https://api.github.com/repos/momo10216/plg_json/releases  |
+| url            | URL of the JSON service.  | http://ip.jsontest.com/  |
 | view           |             |             |         |
