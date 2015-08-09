@@ -10,8 +10,8 @@ Follow these steps:
 # Options
 |     Option     |       Description         | Example |
 |----------------|---------------------------|---------|
-| fields         |                           |         |
-| labels         |                           |         |
+| fields         | Fields to be displayed (only used by table or record view)  | tag_name,name,zipball_url  |
+| labels         | Labels for lists to be displayed (only used by table or record view)  | Version,Description,ZIP  |
 | scope          | Define the scope of the data to be displayed. You can use: numbers, ranges, oldest, latest  | 1-oldest, 1-, oldest-latest  |
 | sortDirection  |                           |         |
 | sortField      |                           |         |
