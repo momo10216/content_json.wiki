@@ -10,14 +10,14 @@ Follow these steps:
 # Options
 | Option | Optional | Default | Description | Example |
 |--------|----------|---------|-------------|---------|
-| execute  | Y | client  | Where should the data be inserted (client/server)?  | client  |
-| fields   | Y | | Fields to be displayed (only used by table or record view)  | tag_name,name,zipball_url  |
-| labels   | Y | | Labels for lists to be displayed (only used by table or record view)  | Version,Description,ZIP  |
-| scope    | Y | all | Define the scope of the data to be displayed. You can use: numbers, ranges, oldest, latest, all  | 1-oldest, 1-, oldest-latest  |
-| sortDirection  | Y | | Define order (asc, desc) to be used for sorting.  | desc  |
-| sortField      | Y | | Define field to be used for sorting.  | tag_name  |
-| url            | N | | URL of the JSON service.  | http://ip.jsontest.com/  |
-| view           | N | | Define the type (table, records, fields) of display to be used.  | table  |
+| execute  |  Y  | client  | Where should the data be inserted (client/server)?  | client  |
+| fields   |  Y  | | Fields to be displayed (only used by table or record view)  | tag_name,name,zipball_url  |
+| labels   |  Y  | | Labels for lists to be displayed (only used by table or record view)  | Version,Description,ZIP  |
+| scope    |  Y  | all | Define the scope of the data to be displayed. You can use: numbers, ranges, oldest, latest, all  | 1-oldest, 1-, oldest-latest  |
+| sortDirection  |  Y  | | Define order (asc, desc) to be used for sorting.  | desc  |
+| sortField      |  Y  | | Define field to be used for sorting.  | tag_name  |
+| url            |  N  | | URL of the JSON service.  | http://ip.jsontest.com/  |
+| view           |  N  | | Define the type (table, records, fields) of display to be used.  | table  |
 
 # Examples
 | Project | Description | Code |
