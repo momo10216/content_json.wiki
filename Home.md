@@ -15,7 +15,7 @@ Follow these steps:
 # Options
 | Option | Optional | Default | Description | Example |
 |--------|----------|---------|-------------|---------|
-| caching  | Y | no  | How long should the json data be cached in seconds  | 3600  |
+| caching  | Y | no  | How long should the json data be cached in seconds (only works for execute=server) | 3600  |
 | execute  | Y | client  | Where should the data be inserted (client/server)?  | client  |
 | fields   | Y | | Fields to be displayed (only used by table or record view)  | tag_name,name,zipball_url  |
 | labels   | Y | | Labels for lists to be displayed (only used by table or record view)  | Version,Description,ZIP  |
