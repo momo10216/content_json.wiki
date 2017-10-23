@@ -1,11 +1,16 @@
 This Joomla plugin enables to put up some dynamic JSON informations into your content.
 
-# How to use this plugin?
+# How to use this plugin in an article?
 Follow these steps:
 * Download the current version as ZIP from here.
 * Install the ZIP at your Joomla site (Administrator - Extension)
 * Enable the  plugin (Administrator - Extension - Plugins)
 * Put the following text into a new or existing article: `{json url=[https://api.github.com/repos/momo10216/plg_json/releases] execute=[client] scope=[all] view=[table] fields=[tag_name,name,zipball_url] labels=[Version,Description,ZIP] sortField=[tag_name] sortDirection=[desc]}`
+
+# How to use this plugin in a module (Custom HTML)?
+* Add new module (Customized HTML)
+* Set options "Prepare content" = Yes
+* Now you can use any plugins installed
 
 # Options
 | Option | Optional | Default | Description | Example |
